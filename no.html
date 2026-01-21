@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Please Try Again</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(to bottom, pink, #ffe6f0);
+            font-family: 'Dancing Script', cursive;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            height: 100vh;
+            margin: 0;
+            color: #333;
+            overflow: hidden;
+            position: relative;
+        }
+        .floating-heart {
+            position: absolute;
+            font-size: 2em;
+            animation: float 6s linear infinite;
+            opacity: 0.7;
+        }
+        .floating-heart:nth-child(1) { top: 10%; left: 10%; animation-delay: 0s; }
+        .floating-heart:nth-child(2) { top: 20%; right: 15%; animation-delay: 2s; }
+        .floating-heart:nth-child(3) { top: 50%; left: 20%; animation-delay: 4s; }
+        .floating-heart:nth-child(4) { top: 70%; right: 10%; animation-delay: 1s; }
+        .floating-heart:nth-child(5) { top: 30%; left: 50%; animation-delay: 3s; }
+        .message {
+            font-size: 3.5em;
+            margin-bottom: 30px;
+            animation: droop 2s infinite, fadeIn 2s ease-in-out;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        .pictures {
+            font-size: 4em;
+            animation: bounce 1s infinite, fadeIn 2s ease-in-out 0.5s both;
+        }
+        @keyframes float {
+            0% { transform: translateY(0) rotate(0deg); }
+            100% { transform: translateY(-100vh) rotate(360deg); }
+        }
+        @keyframes droop {
+            0%, 100% { transform: rotate(0deg) scale(1); }
+            50% { transform: rotate(-2deg) scale(0.98); }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+    </style>
+</head>
+<body>
+    <div class="floating-heart">💔</div>
+    <div class="floating-heart">😢</div>
+    <div class="floating-heart">🌧️</div>
+    <div class="floating-heart">🥺</div>
+    <div class="floating-heart">😔</div>
+    <div class="message">You're an assshole lol your loss Get lost 😢</div>
+    <div class="pictures">😔 💔 🥺 😞 🌧️</div>
+</body>
+</html>

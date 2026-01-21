@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(to bottom, pink, #ffe6f0);
+            font-family: 'Dancing Script', cursive;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            height: 100vh;
+            margin: 0;
+            color: #333;
+            overflow: hidden;
+            position: relative;
+        }
+        .floating-heart {
+            position: absolute;
+            font-size: 2em;
+            animation: float 6s linear infinite;
+            opacity: 0.7;
+        }
+        .floating-heart:nth-child(1) { top: 10%; left: 10%; animation-delay: 0s; }
+        .floating-heart:nth-child(2) { top: 20%; right: 15%; animation-delay: 2s; }
+        .floating-heart:nth-child(3) { top: 50%; left: 20%; animation-delay: 4s; }
+        .floating-heart:nth-child(4) { top: 70%; right: 10%; animation-delay: 1s; }
+        .floating-heart:nth-child(5) { top: 30%; left: 50%; animation-delay: 3s; }
+        h1 {
+            font-size: 3.5em;
+            margin-bottom: 30px;
+            animation: pulse 2s infinite, fadeIn 2s ease-in-out;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        button {
+            font-size: 1.8em;
+            padding: 15px 30px;
+            margin: 10px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-family: 'Dancing Script', cursive;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .yes-btn {
+            background-color: #ff69b4;
+            color: white;
+        }
+        .yes-btn:hover {
+            background-color: #ff1493;
+            transform: scale(1.1);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+        }
+        .no-btn {
+            background-color: #ffb6c1;
+            color: white;
+            position: relative;
+        }
+        .no-btn:hover {
+            animation: runAway 0.5s ease-in-out;
+        }
+        @keyframes float {
+            0% { transform: translateY(0) rotate(0deg); }
+            100% { transform: translateY(-100vh) rotate(360deg); }
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes runAway {
+            0% { transform: translateX(0); }
+            25% { transform: translateX(10px) translateY(-5px); }
+            50% { transform: translateX(-10px) translateY(5px); }
+            75% { transform: translateX(5px) translateY(-10px); }
+            100% { transform: translateX(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="floating-heart">💖</div>
+    <div class="floating-heart">❤️</div>
+    <div class="floating-heart">🌸</div>
+    <div class="floating-heart">🥰</div>
+    <div class="floating-heart">💕</div>
+    <h1>Will you be my Valentine Mr.Akash? 💖</h1>
+    <button class="yes-btn" onclick="window.location.href='yes.html'">Yes</button>
+    <button class="no-btn" onclick="window.location.href='no.html'">No</button>
+</body>
+</html>
